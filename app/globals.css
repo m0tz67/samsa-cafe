@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at 10% 10%, rgba(255, 255, 255, 0.58), transparent 22%),
+    radial-gradient(circle at 88% 14%, rgba(160, 107, 69, 0.1), transparent 20%),
+    radial-gradient(circle at 50% 100%, rgba(122, 82, 48, 0.05), transparent 28%),
+    linear-gradient(180deg, #fbf4eb 0%, #f4e8da 42%, #efdfcf 100%);
+  color: #2e2a26;
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
+  letter-spacing: 0.01em;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+}
+
+::selection {
+  background: rgba(160, 107, 69, 0.2);
+}
+
+.section-shell {
+  @apply mx-auto w-full max-w-[1540px] px-4 sm:px-6 lg:px-8;
+}
+
+.section-title {
+  @apply font-serif text-4xl leading-[0.94] tracking-[0.02em] text-clay sm:text-5xl;
+}
+
+.section-copy {
+  @apply text-[1.05rem] leading-8 text-black/70 sm:text-[1.15rem];
+}
+
+.card-surface {
+  @apply rounded-[30px] border bg-white shadow-soft backdrop-blur-md;
+  border-color: rgba(160, 107, 69, 0.1);
+}
+
+.paper-panel {
+  @apply rounded-[32px] border border-[#ffffff66] bg-[linear-gradient(180deg,rgba(255,252,248,0.88),rgba(244,231,216,0.72))] shadow-soft;
+}
+
+.eyebrow {
+  @apply text-sm uppercase tracking-[0.28em] text-clay/60;
+}
+
+.section-wash {
+  @apply relative overflow-hidden;
+}
